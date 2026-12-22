@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tram Tran · Copywriter · Content & Creative Marketing</title>
+  <meta name="description" content="Portfolio of Tram Tran, Copywriter and Content & Creative Marketing professional. Campaign work, social content, and brand storytelling.">
+  <meta name="theme-color" content="#0b0813">
+
+  <!-- "anim" switches on the tall, pinned layouts. Without it (no JS, reduced motion,
+       or a failed CDN) the page is a normal static page with everything visible. -->
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+      document.documentElement.classList.add('anim', 'booting');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="home/style.css">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Draggable.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+
+  <!-- PROJECTS: one line per project. The order here is the order on the page.
+       To hide a project, delete its line. To add one, copy a folder in projects/ and add a line. -->
+  <script defer src="projects/imp/info.js"></script>
+  <script defer src="projects/generali/info.js"></script>
+  <script defer src="projects/ysl-libre/info.js"></script>
+  <script defer src="projects/pickdi/info.js"></script>
+  <script defer src="projects/techcombank/info.js"></script>
+  <script defer src="projects/beauty/info.js"></script>
+  <script defer src="projects/nha-nam/info.js"></script>
+  <script defer src="projects/house-to-home/info.js"></script>
+  <script defer src="projects/4seating/info.js"></script>
+
+  <script defer src="home/script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#experience">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__logo" href="#top">Tram Tran</a>
+    <a class="btn btn--small" href="#contact">Hire me</a>
+  </header>
+
+  <main>
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__stage">
+        <!-- FILL LATER: home/video/hero.mp4 (a short seamless loop) + home/img/hero-poster.jpg -->
+        <video class="media" data-loop src="home/video/hero.mp4" poster="home/img/hero-poster.jpg" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+        <div class="hero__overlay"></div>
+
+        <!-- Portrait: replace home/img/tram-tran.webp (background removed) to change it -->
+        <div class="hero__photo"><img src="home/img/tram-tran.webp" alt="Tram Tran" width="553" height="1087" fetchpriority="high"></div>
+
+        <div class="hero__content">
+          <h1 class="headline headline--xl">
+            <span class="line"><span>Insight in,</span></span>
+            <span class="line accent"><span>performance out.</span></span>
+          </h1>
+          <p class="subtitle">I’m Tram Tran, a Social Marketing &amp; Communications Specialist with 2+ years across agencies, global brands &amp; grassroots campaigns.</p>
+          <div class="btn-row">
+            <a class="btn" href="#work">Explore my work</a>
+            <a class="btn btn--ghost" href="#contact">Hire me</a>
+          </div>
+          <p class="eyebrow">Copywriter · Content · Creative</p>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+    <!-- ============ 2. EXPERIENCE ============ -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <p class="eyebrow">Experience</p>
+        <h2 class="headline" data-lines>
+          <span class="line"><span>Four chapters,</span></span>
+          <span class="line accent"><span>many hats worn.</span></span>
+        </h2>
+        <article class="chapter">
+          <header class="chapter__head">
+            <p class="chapter__num" aria-hidden="true">01</p>
+            <h3>IMP Agency</h3>
+            <p class="chapter__role">Growth Marketing Executive</p>
+            <p class="mono">Oct 2025 to Now</p>
+            <p class="chapter__text">Ranked IMP’s blog #1 in ChatGPT for “revenue share agency”, with 4 to 5 articles regularly cited by AI tools.</p>
+          </header>
+          <!-- Filled from projects/<name>/info.js (job: 'imp') -->
+          <ol class="chapter__projects" data-job="imp"></ol>
+        </article>
+        <article class="chapter">
+          <header class="chapter__head">
+            <p class="chapter__num" aria-hidden="true">02</p>
+            <h3>VML</h3>
+            <p class="chapter__role">Copywriter Intern</p>
+            <p class="mono">Jun to Sep 2025</p>
+            <p class="chapter__text">Worked with Techcombank, Generali, YSL Beauty, Vichy and La Roche-Posay.</p>
+          </header>
+          <!-- Filled from projects/<name>/info.js (job: 'vml') -->
+          <ol class="chapter__projects" data-job="vml"></ol>
+        </article>
+        <article class="chapter">
+          <header class="chapter__head">
+            <p class="chapter__num" aria-hidden="true">03</p>
+            <h3>PickDi</h3>
+            <p class="chapter__role">Digital Marketing Specialist</p>
+            <p class="mono">2025 · Training program</p>
+          </header>
+          <!-- Filled from projects/<name>/info.js (job: 'pickdi') -->
+          <ol class="chapter__projects" data-job="pickdi"></ol>
+        </article>
+        <article class="chapter">
+          <header class="chapter__head">
+            <p class="chapter__num" aria-hidden="true">04</p>
+            <h3>Freelance</h3>
+            <p class="chapter__role">Social Media Freelancer</p>
+            <p class="mono">2023 to Now</p>
+            <p class="chapter__text">Content strategy, social posts, TikTok video production and book events. Also with Studylink, UNDP and SheCodes.</p>
+          </header>
+          <!-- Filled from projects/<name>/info.js (job: 'freelance') -->
+          <ol class="chapter__projects" data-job="freelance"></ol>
+        </article>
+      </div>
+      <div class="logos" role="region" aria-label="Brands I’ve worked with">
+        <div class="logos__track">
+          <ul class="logos__set">
+            <li><img src="home/logos/generali.png" alt="Generali" width="381" height="315"></li>
+            <li><img src="home/logos/ysl.png" alt="YSL" width="502" height="306"></li>
+            <li><img src="home/logos/la-roche-posay.png" alt="La Roche-Posay" width="210" height="55"></li>
+            <li><img src="home/logos/vichy.png" alt="Vichy" width="800" height="268"></li>
+            <li><img src="home/logos/techcombank.png" alt="Techcombank" width="704" height="332"></li>
+            <li><img src="home/logos/anua.png" alt="Anua" width="560" height="152"></li>
+            <li><img src="home/logos/medicube.png" alt="Medicube" width="364" height="87"></li>
+            <li><img src="home/logos/nha-nam.png" alt="Nhã Nam" width="155" height="153"></li>
+            <li><img src="home/logos/imp.png" alt="IMP Marketing" width="284" height="118"></li>
+            <li class="logos__navy"><img src="projects/house-to-home/images/hth-logo.png" alt="House To Home" width="880" height="880"></li>
+            <li>UNDP</li>
+            <li>SheCodes</li>
+          </ul>
+          <ul class="logos__set" aria-hidden="true">
+            <li><img src="home/logos/generali.png" alt="" width="381" height="315"></li>
+            <li><img src="home/logos/ysl.png" alt="" width="502" height="306"></li>
+            <li><img src="home/logos/la-roche-posay.png" alt="" width="210" height="55"></li>
+            <li><img src="home/logos/vichy.png" alt="" width="800" height="268"></li>
+            <li><img src="home/logos/techcombank.png" alt="" width="704" height="332"></li>
+            <li><img src="home/logos/anua.png" alt="" width="560" height="152"></li>
+            <li><img src="home/logos/medicube.png" alt="" width="364" height="87"></li>
+            <li><img src="home/logos/nha-nam.png" alt="" width="155" height="153"></li>
+            <li><img src="home/logos/imp.png" alt="" width="284" height="118"></li>
+            <li class="logos__navy"><img src="projects/house-to-home/images/hth-logo.png" alt="" width="880" height="880"></li>
+            <li>UNDP</li>
+            <li>SheCodes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="container">
+        <p class="eyebrow">What I do best</p>
+        <h2 class="headline" data-lines>
+          <span class="line"><span>Strategy</span></span>
+          <span class="line accent"><span>&amp; story</span></span>
+        </h2>
+
+        <div class="glass-wrap">
+          <div class="glass-halo" aria-hidden="true"></div>
+          <div class="glass">
+            <h3 class="glass__title">Content that travels</h3>
+            <p class="glass__text">I start with what people actually feel, shape it into stories worth sharing, and distribute them where they’ll travel furthest, from TikTok to TVC.</p>
+            <ul class="tags">
+              <li>IMC Planning</li><li>Social Strategy</li><li>Copywriting</li><li>KOL Briefs</li><li>Amazon / Shopee / TikTok PDPs</li><li>Paid Social Basics</li><li>AI-assisted Video</li>
+            </ul>
+            <a class="btn" href="#work">See the work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. STORY ============ -->
+    <section class="story" id="story">
+      <!-- FILL LATER: home/video/story.mp4 (a short seamless loop) + home/img/story-poster.jpg -->
+      <video class="media" data-loop src="home/video/story.mp4" poster="home/img/story-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+      <div class="story__fade"></div>
+      <!-- Words are split automatically for the animation. -->
+      <h2 class="headline headline--xl story__headline" data-words>
+        <span class="block">Good content isn’t luck.</span>
+        <span class="block accent">It’s research + instinct + relentless testing.</span>
+      </h2>
+    </section>
+
+    <!-- ============ 5. WORK ============ -->
+    <section class="work" id="work">
+      <div class="work__head">
+        <p class="eyebrow">My work</p>
+        <h2 class="headline" data-lines>
+          <span class="line"><span>Pick</span></span>
+          <span class="line accent"><span>a project.</span></span>
+        </h2>
+      </div>
+
+      <!-- Slides are built from projects/<name>/info.js -->
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Projects">
+        <ul class="carousel__track" tabindex="0"></ul>
+        <div class="carousel__nav">
+          <button type="button" class="round" data-step="-1" aria-label="Previous project">←</button>
+          <p class="mono" aria-live="polite"><span class="carousel__now">1</span> / <span class="carousel__total"></span></p>
+          <button type="button" class="round" data-step="1" aria-label="Next project">→</button>
+        </div>
+      </div>
+
+      <p class="mono work__hint">Or play: drag, throw or click a card</p>
+      <div class="browser">
+        <div class="browser__bar">
+          <div class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="browser__url">tram-tran / work</div>
+        </div>
+        <!-- Cards are built from projects/<name>/info.js -->
+        <div class="browser__body" id="cards"></div>
+      </div>
+    </section>
+
+    <!-- ============ 6. AWARDS + CERTIFICATES ============ -->
+    <section class="awards" id="awards">
+      <div class="container">
+        <p class="eyebrow">Awards &amp; certificates</p>
+        <h2 class="headline" data-lines>
+          <span class="line"><span>Always</span></span>
+          <span class="line accent"><span>learning.</span></span>
+        </h2>
+        <article class="award">
+          <div class="award__frame"><div class="award__mat">
+            <img src="home/awards/young-researcher.jpg" alt="Young Researcher Award certificate" width="667" height="470" loading="lazy">
+          </div></div>
+          <div class="award__text">
+            <p class="mono">UEH University · 2024</p>
+            <h3>Young Researcher Award <span class="accent">Class A</span></h3>
+            <p>Team research on what makes domestic travellers want to return to Phan Thiết.</p>
+            <div class="award__lesson"><p class="mono">What I learned</p><p>Good content starts with evidence. I learned to set a clear scope of work, then study how travellers behave and what makes them choose, and return to, a destination. From there we dug deeper and proposed ways for Phan Thiết to grow its tourism marketing and promote its local culture.</p></div>
+          </div>
+        </article>
+        <article class="award">
+          <div class="award__frame"><div class="award__mat">
+            <img src="home/awards/marketing-management.jpg" alt="Marketing Management certificate" width="347" height="491" loading="lazy">
+          </div></div>
+          <div class="award__text">
+            <p class="mono">AIM Academy · April 2025</p>
+            <h3>Marketing Management <span class="accent">Real Project</span></h3>
+            <p>A project-based course built around a brief from VIFON.</p>
+            <div class="award__lesson"><p class="mono">What I learned</p><p>I learned to build a strategy plan for a VIFON product launch, then pitch it and take feedback from agencies such as Publicis and 1994 Agency. Our mentor was a Brand Manager from Budweiser.</p></div>
+          </div>
+        </article>
+        <article class="award">
+          <div class="award__frame"><div class="award__mat">
+            <img src="home/awards/imc-plan.jpg" alt="IMC Plan certificate" width="345" height="491" loading="lazy">
+          </div></div>
+          <div class="award__text">
+            <p class="mono">Brand Camp · April 2025</p>
+            <h3>IMC Plan <span class="accent">Certificate</span></h3>
+            <p>An e-learning course on integrated marketing communications planning, led by Mai Hồng Ngọc.</p>
+            <div class="award__lesson"><p class="mono">What I learned</p><p>I learned that an IMC plan can be approached from many directions, and how to dig deeper into insights. The biggest lesson: a successful campaign needs an insight that is compelling from the very start.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 7. LAPTOP: opens by itself when it scrolls into view ============ -->
+    <section class="finale" id="lets-work">
+      <div class="laptop">
+        <div class="laptop__rig">
+          <div class="laptop__base" aria-hidden="true"><div class="laptop__keys"></div><div class="laptop__pad"></div></div>
+          <div class="laptop__lid">
+            <div class="laptop__back" aria-hidden="true"><span>TT</span></div>
+            <div class="laptop__screen">
+              <div class="laptop__content">
+                <p class="eyebrow">That’s my story so far</p>
+                <h2 class="headline">Let’s work together.</h2>
+                <p>This is a short recap of what I’ve done: the journey from insight to idea, and how I took on each challenge along the way. I hope we can sit down for a talk and get to know each other better.</p>
+                <a class="btn btn--light" href="#contact">Let’s work</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. CONTACT ============ -->
+    <section class="contact" id="contact">
+      <h2 class="headline" data-lines>
+        <span class="line"><span>Contact <em class="accent">me.</em></span></span>
+      </h2>
+      <ul class="contact__list">
+        <li><a href="https://www.linkedin.com/in/tranthithuytram/" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><b>linkedin.com/in/tranthithuytram</b><i aria-hidden="true">↗</i></a></li>
+        <li><a href="mailto:tramtran.contact@gmail.com"><span class="mono">Email address</span><b>tramtran.contact@gmail.com</b><i aria-hidden="true">↗</i></a></li>
+        <li><a href="tel:+84904440145"><span class="mono">Phone number</span><b>0904 440 145</b><i aria-hidden="true">↗</i></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="nav__logo">Tram Tran</span>
+    <span>© 2026 Tram Tran · Copywriter · Content &amp; Creative</span>
+    <nav aria-label="Contact links"><a href="mailto:tramtran.contact@gmail.com">Email</a><a href="https://www.linkedin.com/in/tranthithuytram/" target="_blank" rel="noopener">LinkedIn</a></nav>
+  </footer>
+
+  <!-- ============ 5. PROJECT POPUP (content comes from projects/<name>/info.js) ============ -->
+  <dialog class="modal" aria-labelledby="modal-title">
+    <div class="modal__backdrop"></div>
+    <div class="modal__panel">
+      <div class="modal__clip">
+        <div class="modal__inner">
+          <div class="modal__head">
+            <div><h2 id="modal-title"></h2><p class="modal__tagline"></p></div>
+            <a class="btn btn--small modal__visit" target="_blank" rel="noopener">View live ↗</a>
+          </div>
+          <div class="modal__frame" data-lenis-prevent tabindex="0" aria-label="Project preview"></div>
+        </div>
+        <img class="modal__cover" alt="">
+      </div>
+      <button class="modal__close" type="button" aria-label="Close">×</button>
+    </div>
+  </dialog>
+</body>
+</html>
