@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vichy, YSL Beauty, La Roche-Posay · Tram Tran</title>
+  <meta name="description" content="Case study: social content for Vichy, La Roche-Posay and YSL Beauty, by Tram Tran at VML.">
+  <meta name="theme-color" content="#070707">
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+      document.documentElement.classList.add('anim', 'booting');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="case page-beauty">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__logo" href="../../index.html">Tram Tran</a>
+    <a class="btn btn--small" href="../../index.html#work">← All work</a>
+  </header>
+
+  <main id="main">
+    <!-- ========== TOP OF THE PAGE ========== -->
+    <section class="case__hero">
+      <div class="container">
+        <p class="eyebrow">Case study · VML</p>
+        <h1 class="headline headline--xl"><span class="line"><span>Social</span></span><span class="line"><span>content.</span></span></h1>
+        <p class="case__summary">Three beauty brands, five projects.</p>
+        <dl class="facts">
+          <div><dt class="mono">Clients</dt><dd>Vichy · YSL Beauty · La Roche-Posay</dd></div>
+          <div><dt class="mono">Role</dt><dd>Copywriter Intern</dd></div>
+          <div><dt class="mono">Scope</dt><dd>Captions · TikTok scripts · KOL direction</dd></div>
+          <div><dt class="mono">Time</dt><dd>June to September 2025</dd></div>
+        </dl>
+        <nav class="case__cover doors" aria-label="Brands on this page">
+          <a class="door brand--vichy" href="#vichy"><img class="door__pic" src="images/brand-vichy.jpg" alt="" width="800" height="1000"><img class="door__logo" src="images/logo-vichy-white.png" alt="Vichy"><span class="door__foot">2 projects<i aria-hidden="true">↓</i></span></a>
+          <a class="door brand--ysl" href="#ysl"><img class="door__pic" src="images/brand-ysl.jpg" alt="" width="800" height="1000"><img class="door__logo" src="images/logo-ysl-white.png" alt="YSL Beauty"><span class="door__foot">2 projects<i aria-hidden="true">↓</i></span></a>
+          <a class="door brand--lrp" href="#lrp"><img class="door__pic" src="images/brand-lrp.jpg" alt="" width="800" height="1000"><img class="door__logo" src="images/logo-la-roche-posay-white.png" alt="La Roche-Posay"><span class="door__foot">1 project<i aria-hidden="true">↓</i></span></a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ========== 1. VICHY ========== -->
+    <section class="brand brand--vichy" id="vichy">
+      <div class="band">
+        <div class="container">
+          <div class="brand__top"><p class="step">1 · Vichy</p><img class="mark" src="images/logo-vichy-white.png" alt="Vichy"></div>
+          <h2 class="headline" data-lines><span class="line"><span>16 signs of ageing,</span></span><span class="line"><span>one serum.</span></span></h2>
+          <ul class="points">
+            <li data-rise><h3>The brand</h3><p>Vichy launched Collagen Specialist 16, an anti-ageing serum built on 15 years of research.</p></li>
+            <li data-rise><h3>The challenge</h3><p>People want deeper skincare that is safe and works for the long term.</p></li>
+            <li data-rise><h3>The solution</h3><p>Turn complex science into simple stories, first on the fanpage, then with creators.</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container brand__work">
+        <ul class="projects">
+          <li class="project" data-rise>
+            <button class="project__pic" type="button" data-open="vichy-captions" aria-label="Open Launch captions"><img src="images/vichy-serum.jpg" alt="" width="1534" height="856" loading="lazy"></button>
+            <div class="project__text"><h3>Launch captions</h3><p class="mono">June · Fanpage</p><p>Captions that introduce the serum and the 16 signs of ageing.</p><button class="project__more" type="button" data-open="vichy-captions">See the project <span aria-hidden="true">→</span></button></div>
+          </li>
+          <li class="project" data-rise>
+            <button class="project__pic" type="button" data-open="vichy-tiktok" aria-label="Open TikTok scripts"><img src="images/vichy-collagen-book.jpg" alt="" width="931" height="515" loading="lazy"></button>
+            <div class="project__text"><h3>TikTok scripts</h3><p class="mono">July · Six types of creators</p><p>Seven content angles, with hooks, calls to action and a filming guideline.</p><button class="project__more" type="button" data-open="vichy-tiktok">See the project <span aria-hidden="true">→</span></button></div>
+          </li>
+        </ul>
+        <dialog class="sheet" id="vichy-captions" aria-labelledby="vichy-captions-title" data-lenis-prevent>
+          <div class="sheet__box">
+            <button class="sheet__close" type="button" aria-label="Close">×</button>
+            <p class="step">Vichy · June</p>
+            <h2 id="vichy-captions-title">Launch captions</h2>
+            <div class="brief"><div><h4>Context</h4><p>Vichy brings a new anti-ageing serum to people who care about in-depth skincare.</p></div><div><h4>My part</h4><p>Wrote captions for the Vichy fanpage. Two approved posts are shown here.</p></div></div>
+
+            <article class="plan post" lang="vi">
+              <h4>POST 2 | Tháng 6 - May be you missed this sign</h4>
+              <div class="post__row">
+                <div class="post__visual"><img src="images/vichy-post-2.jpg" alt="Visual: 16 signs of ageing, with the serum and a woman in red" width="824" height="407" loading="lazy"><p lang="en"><b>In English</b>“16 signs of ageing. Have you covered them all? Collagen 16 cares for every one of them.”</p></div>
+                <div class="post__text"><p class="mark-line"><b>Pillar 2: Sự thật của lão hoá và các dấu hiệu không ngờ</b></p>
+<p><b>Caption:</b><br>16 dấu hiệu lão hoá<br>Bạn đã cải thiện đủ chưa?</p>
+<p>Biết gì chưa người đẹp 🤔 ?<br>Lão hoá không chỉ gói gọn trong 1-2 dấu hiệu mà có tới 16 dấu hiệu xuất hiện trên da</p>
+<p>Thấu hiểu điều đó, Vichy cho ra mắt Collagen 16 Bonding Serum, với công nghệ Co-Bonding vượt trội giúp “xử đẹp” toàn diện 16 dấu hiệu lão hoá, nhờ:</p>
+<p>✨ Thúc đẩy làn da tái tạo trọn bộ 16 loại collagen nuôi dưỡng và phục hồi độ săn chắc và đàn hồi, làm mờ nếp nhăn.<br>✨ Kết nối lại mạng lưới collagen đã yếu do lão hoá, củng cố nền tảng da vững chắc, giữ da luôn căng mịn, trẻ khoẻ lâu dài.</p>
+<p>Đừng chủ quan với những dấu hiệu lão hoá nhỏ. Chọn Collagen 16 để bắt đầu hành trình trọn “Sinh Đẹp” cùng Vichy nhé!</p>
+<p>👉 Mua ngay Collagen 16 serum tại đây [link]</p>
+<div class="post__end"><p>#Vichy #Serum_Collagen #MeandmyCOLLAGEN</p><img src="images/vichy-approved.webp" alt="Stamp: approved" width="504" height="380"></div></div>
+              </div>
+            </article>
+            <article class="plan post" lang="vi">
+              <h4>POST 4 | Tháng 6 - Cấu trúc collagen thì phức tạp, nhưng sinh đẹp trọn vẹn thì đơn giản khi 1=16</h4>
+              <div class="post__row">
+                <div class="post__visual"><img src="images/vichy-post-4.jpg" alt="Visual: 16 types of collagen, a collagen network on a red background" width="597" height="596" loading="lazy"><p lang="en"><b>In English</b>“16 types of collagen, hard to see on your skin? Renew and reconnect them all in one step.”</p></div>
+                <div class="post__text"><p class="mark-line"><b>Pillar 2: Sự thật của lão hoá và các dấu hiệu không ngờ</b></p>
+<p><b>Cấu Trúc Collagen Thì Phức Tạp, Nhưng Sinh Đẹp Trọn Vẹn Thì Đơn Giản Với 1=16</b></p>
+<p><b>Caption:</b><br>16 LOẠI COLLAGEN KHÓ NHẰN TRÊN DA?<br>ĐÃ CÓ VICHY<br>TĂNG SINH &amp; LIÊN KẾT 16 LOẠI COLLAGEN</p>
+<p>Mạng lưới collagen trên da phức tạp hơn bạn nghĩ với 16 nhóm collagen khác nhau, mỗi nhóm giữ một vai trò riêng biệt, là "khung nâng đỡ" vững chắc cho làn da. Vậy bạn đã có bí quyết nào để chăm sóc trọn vẹn chỉ với một bước đơn giản chưa?</p>
+<p>Để 1=16, câu trả lời chính là Vichy Collagen 16 Bonding Serum. Với sức mạnh đột phá từ công nghệ mới Co-Bonding đột phá, serum không chỉ kích hoạt tăng sinh mà còn tái liên kết mạnh mẽ toàn bộ các nhóm collagen, Từ đó, 16/16 dấu hiệu lão hóa sẽ được cải thiện rõ rệt, trả lại cho bạn làn da săn chắc, mịn màng và rạng rỡ đầy sức sống ✨.</p>
+<p>Đừng bỏ lỡ cơ hội chọn Collagen 16, trọn "sinh" đẹp nha 😉</p>
+<p>👉 Mua ngay Collagen 16 serum tại đây [link]</p>
+<div class="post__end"><p>#Vichy #Serum_Collagen #MeandmyCOLLAGEN</p><img src="images/vichy-approved.webp" alt="Stamp: approved" width="504" height="380"></div></div>
+              </div>
+            </article>
+            <p class="sheet__note">The captions are in Vietnamese. Words, visuals and approval stamps come from my original slides, the layout was redesigned for this page.</p>
+          </div>
+        </dialog>
+        <dialog class="sheet" id="vichy-tiktok" aria-labelledby="vichy-tiktok-title" data-lenis-prevent>
+          <div class="sheet__box">
+            <button class="sheet__close" type="button" aria-label="Close">×</button>
+            <p class="step">Vichy · July</p>
+            <h2 id="vichy-tiktok-title">TikTok scripts</h2>
+            <div class="brief"><div><h4>Context</h4><p>After launch, creators explain the serum in their own voice.</p></div><div><h4>My part</h4><p>Proposed the angles, wrote the scripts and the filming guideline for KOLs and KOCs.</p></div><div><h4>Result</h4><p>Client buy-in after two rounds.</p></div></div>
+            <ol class="shape"><li><b>Hook</b>Stop the scroll</li><li><b>Content</b>Show the proof</li><li><b>Highlight</b>Leave one message and a call to action</li></ol>
+            <div class="tabs" role="tablist" aria-label="Creator types"><button type="button" role="tab" id="tab-medfluencer" aria-controls="panel-medfluencer" aria-selected="true">Medfluencer</button><button type="button" role="tab" id="tab-skin" aria-controls="panel-skin" aria-selected="false" tabindex=-1>Skin influencer</button><button type="button" role="tab" id="tab-beauty" aria-controls="panel-beauty" aria-selected="false" tabindex=-1>Beauty blogger</button><button type="button" role="tab" id="tab-wellness" aria-controls="panel-wellness" aria-selected="false" tabindex=-1>Lifestyle wellness</button><button type="button" role="tab" id="tab-mix" aria-controls="panel-mix" aria-selected="false" tabindex=-1>Lifestyle mix</button><button type="button" role="tab" id="tab-fashion" aria-controls="panel-fashion" aria-selected="false" tabindex=-1>Lifestyle fashion</button></div>
+            <div class="panel" role="tabpanel" id="panel-medfluencer" aria-labelledby="tab-medfluencer">
+              <h3>Breaking news in skin science</h3><p>Recap the launch event, the research and what is new in the formula.</p><p class="hook"><b>Sample hook</b>“Decoding 16 signs of ageing with the skin experts.”</p>
+              <article class="plan" lang="vi">
+                <h4>Pillar 1 &amp; 6: Tin nóng hổi trong giới skin science</h4>
+                <div class="plan__top"><div class="plan__pics"><img src="images/vichy-tiktok-medfluencer.webp" alt="Reference videos for this script" width="692" height="718" loading="lazy"></div><dl><div><dt>Direction</dt><dd><p>Chia sẻ trải nghiệm tham gia sự kiện ra mắt sản phẩm mới của Vichy.</p></dd></div><div><dt>Format</dt><dd><p>Short VDO (1,5 - 2 min)</p></dd></div><div><dt>Content type</dt><dd><p>Review, event recap</p></dd></div><div><dt>Mục đích</dt><dd><p>Tham gia hoạt động tại sự kiện và giới thiệu sản phẩm mới.</p><p>Nhấn mạnh với ưu điểm của serum:</p><ul><li>Điểm khác biệt của sản phẩm</li><li>Hiệu quả cải thiện 16/16 dấu hiệu lão hoá</li><li>Phát triển bởi các bác sĩ da liễu hàng đầu</li></ul></dd></div><div><dt>Sản phẩm trọng tâm</dt><dd><p>Liftactiv Collagen Specialist 16 Bonding Serum trẻ hoá &amp; săn chắc da</p></dd></div></dl></div>
+                <div class="plan__flow"><section><header><b>Hook</b><span>20%</span></header><p>Giới thiệu sự kiện ra mắt sản phẩm mới.</p><p><b>Một số hook mở đầu có thể sử dụng:</b></p><ul><li>“Cảm nhận sự khác biệt ngay lần đầu sử dụng với làn da mềm mượt, căng bóng cùng Collagen 16/16”</li><li>“Giải mã 16/16 dấu hiệu lão hoá da từ các chuyên gia về chuyên da”</li><li>“Cùng Vichy xoá tan 16 dấu hiệu lão hoá da”</li><li>“Cùng mình tham gia sự kiện ra mắt sản phẩm mới của nhà Vichy”</li></ul></section><section><header><b>Event recap</b><span>20%</span></header><p><b>Chia sẻ trải nghiệm tại sự kiện:</b></p><ul><li>Khách tham dự được soi da miễn phí để kiểm tra tình trạng lão hoá.</li><li>Gặp gỡ, lắng nghe chia sẻ chuyên sâu từ các bác sĩ da liễu đầu ngành.</li></ul><p><b>Giới thiệu sản phẩm tại sự kiện:</b></p><p>L’Oreal đã mất 15 năm để nghiên cứu ra giải pháp giúp cải thiện 16 dấu hiệu lão hoá được chắt lọc gọn trong 1 lọ serum này.</p><p>Serum Collagen 16 giúp bảo vệ da, giúp kích hoạt sản sinh collagen trên da. Đồng thời có cả Niacinamide chống Oxy hoá, phục hồi hàng rào bảo vệ da. Kết hợp với Adenosin giúp giảm nếp nhăn, chống lão hóa da.</p><p>Sản phẩm có thể dùng cho da nhạy cảm, thẩm thấu nhanh, giúp giữ ẩm.</p></section><section><header><b>Highlight</b><span>60%</span></header><p>Tập trung vào đây là sản phẩm phải sử dụng.</p><ul><li>Cải thiện toàn bộ 16/16 dấu hiệu lão hoá</li><li>Tác động toàn bộ 4 nhóm collagen</li><li>Công nghệ đột phá Co-bonding kết nối &amp; củng cố tất cả các loại collagen, tạo mạng lưới Collagen mạnh mẽ</li><li>Thẩm thấu nhanh, phù hợp da nhạy cảm</li></ul><p class="cta"><b>CTA:</b> Bắt đầu hành trình “sinh” đẹp trọn vẹn cùng Collagen 16/16, sử dụng ngay.</p></section></div>
+              </article>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-skin" aria-labelledby="tab-skin" hidden>
+              <h3>The fix for 16 signs of ageing</h3><p>An in-depth review with charts and clear proof.</p><p class="hook"><b>Sample hook</b>“SOS, 16 signs of ageing? The fix is here.”</p>
+              <article class="plan" lang="vi">
+                <h4>Pillar 2: Bảo bối giúp cải thiện 16/16 dấu hiệu lão hoá da</h4>
+                <div class="plan__top"><div class="plan__pics"><img src="images/vichy-tiktok-skin.webp" alt="Reference videos for this script" width="530" height="662" loading="lazy"></div><dl><div><dt>Direction</dt><dd><p>Thể hiện hiệu quả giảm nếp nhăn, tăng collagen, cải thiện toàn diện các dấu hiệu lão hoá qua trải nghiệm thực tế. Có thể chia sẻ ở nhiều tình huống, bối cảnh sử dụng khác nhau.</p></dd></div><div><dt>Format</dt><dd><p>Short VDO (1,5 - 2 min)</p></dd></div><div><dt>Content type</dt><dd><p>Review chuyên sâu, phân tích và có biểu đồ dẫn chứng.</p></dd></div><div><dt>Mục đích</dt><dd><p>Review sản phẩm có dẫn chứng rõ ràng hiệu quả sau một thời gian sử dụng. Nhấn mạnh công dụng vượt trội cải thiện toàn diện 16/16 dấu hiệu lão hoá da. Phù hợp cả làn da nhạy cảm, dễ kích ứng</p></dd></div><div><dt>Sản phẩm trọng tâm</dt><dd><p>Tinh chất VICHY LIFTACTIV SPECIALIST COLLAGEN 16 trẻ hoá &amp; săn chắc da</p></dd></div></dl></div>
+                <div class="plan__flow"><section><header><b>Hook</b><span>30%</span></header><p><b>Một số hook mở đầu có thể sử dụng:</b></p><ul><li>SOS với 16 dấu hiệu lão hoá da, đã có bảo bối Vichy Collagen 16, xoá nhoà vết nhăn.</li><li>Bật mí bảo bối Collagen 16/16, giúp da sinh đẹp xoá tan lo âu</li><li>Bỏ 1 ngón tay xuống nếu làn da của bạn đang gặp phải những vấn đề lão hoá sau và phải cần bảo bối để “hoá giải”</li></ul></section><section><header><b>Content</b><span>50%</span></header><p><b>Giới thiệu sản phẩm &amp; cảm nhận ban đầu:</b></p><ul><li>Serum có texture lỏng nhẹ, thẩm thấu rất nhanh, không gây nhờn rít.</li><li>Dùng được cả cho da nhạy cảm, không kích ứng.</li><li>Serum Collagen 16 giúp bảo vệ da, giúp kích hoạt sản sinh collagen trên da.</li></ul><p><b>Chia sẻ trải nghiệm sau một thời gian sử dụng:</b></p><ul><li>Sau khoảng 2 tuần: các vùng da quanh mắt, rãnh cười mờ rõ rệt.</li><li>Da đều màu hơn, ẩm mịn và cảm giác săn chắc thấy rõ.</li></ul><p><b>Chia sẻ cơ chế khoa học:</b></p><ul><li>Matrixyl &amp; Maitake &amp; Rahmnose: Bộ 3 thành phần tiên tiến giúp cấp ẩm tăng cường độ đàn hồi cho da.</li><li>Niacinamide &amp; Adenosine: Chống oxy hóa &amp; phục hồi hàng rào bảo vệ da.</li></ul></section><section><header><b>Highlight</b><span>30%</span></header><ul><li>Cải thiện 16/16 dấu hiệu lão hoá</li><li>Tác động đồng thời 4 nhóm collagen</li><li>x3.6 collagen, giúp trẻ hóa toàn diện làn da</li><li>Giảm 33% nếp nhăn sau một thời gian sử dụng</li><li>Sau 4 giờ: Da săn chắc rõ rệt, sau 2 tuần: Nếp nhăn cải thiện rõ</li><li>Công nghệ Co-bonding đột phá, tạo mạng lưới Collagen bền vững từ bên trong</li></ul><p class="cta"><b>CTA:</b> “Chọn bảo bối Collagen 16/16, trọn “sinh” đẹp”</p></section></div>
+              </article>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-beauty" aria-labelledby="tab-beauty" hidden>
+              <h3>Stop saying “pretty”, start saying “renewed”</h3><p>In Vietnamese, “xinh đẹp” means pretty. Swap one letter to “sinh đẹp” and it means beauty that renews itself.</p><p class="hook"><b>Sample hook</b>“Revealed for the first time: how I help my skin recover after a long day of makeup.”</p>
+              <article class="plan" lang="vi">
+                <h4>Pillar 3: Ngưng nói về “xinh đẹp”, hãy bắt đầu nói về “sinh đẹp”</h4>
+                <div class="plan__top"><div class="plan__pics"><img src="images/vichy-tiktok-beauty.webp" alt="Reference videos for this script" width="546" height="752" loading="lazy"></div><dl><div><dt>Direction</dt><dd><p>Giải thích ý nghĩa thông điệp “sinh đẹp”, một cách chơi chữ từ “xinh đẹp,” nhấn mạnh lợi ích chức năng của sản phẩm là tăng sinh collagen nội sinh lên đến 3.6 lần. Từ đó, truyền tải thông điệp: chọn Vichy Collagen 16 chính là cách giúp cải thiện dấu hiệu lão hoá, để bạn thật sự “xinh đẹp” và tự tin hơn mỗi ngày.</p></dd></div><div><dt>Format</dt><dd><p>Short VDO (1,5 min)</p></dd></div><div><dt>Content type</dt><dd><p>Review</p></dd></div><div><dt>Mục đích</dt><dd><p>Chứng minh hiệu quả phục hồi, dưỡng ẩm, làm căng bóng da, giúp lớp nền mượt mà hơn. Làm rõ các công dụng như cải thiện toàn diện 16/16 dấu hiệu lão hoá da</p></dd></div><div><dt>Sản phẩm trọng tâm</dt><dd><p>Tinh chất VICHY LIFTACTIV SPECIALIST COLLAGEN 16 trẻ hoá &amp; săn chắc da</p></dd></div></dl></div>
+                <div class="plan__flow"><section><header><b>Hook</b><span>20%</span></header><p>Cải thiện da, giúp các bước make up trở nên dễ dàng hơn.</p><p><b>Một số hook mở đầu có thể sử dụng:</b></p><ul><li>Lần đầu bật mí bí quyết giúp làn da “phục hồi” sau ngày dài makeup</li><li>Hô biến làn da lão hóa chỉ với 1 bước đơn giản</li><li>Đơn giản hoá các bước makeup chỉ với chu trình chăm sóc da toàn vẹn</li></ul></section><section><header><b>Content</b><span>50%</span></header><p><b>Giới thiệu sản phẩm:</b></p><ul><li>Serum kết cấu mỏng nhẹ, thấm cực nhanh</li><li>Dùng được cả cho da nhạy cảm, không kích ứng.</li><li>Serum Collagen 16 giúp bảo vệ da, giúp kích hoạt sản sinh collagen trên da.</li></ul><p><b>Test hiệu quả sau khi apply lên da:</b></p><ul><li>Cảm giác làn da cải thiện các dấu hiệu “lão hoá” sau thời gian sử dụng sản phẩm</li></ul><p><b>Chia sẻ cơ chế:</b></p><ul><li>Niacinamide, Adenosine, Peptides: phục hồi hàng rào bảo vệ, giảm nhăn, kích thích sản sinh collagen 360%.</li></ul></section><section><header><b>Highlight</b><span>30%</span></header><ul><li>Cải thiện 16/16 dấu hiệu lão hóa</li><li>Tác động lên cả 4 nhóm collagen</li><li>x3.6 collagen, giúp da đầy đặn, đàn hồi</li><li>Giảm 33% nếp nhăn, cải thiện da chỉ sau 2 tuần</li><li>Co-bonding Technology: kết nối và tái cấu trúc mạng collagen vững chắc từ sâu bên trong</li></ul><p class="cta"><b>CTA:</b> Vichy Collagen 16 - Cải thiện 16/16 dấu hiệu lão hóa. Chọn Collagen 16, trọn ‘sinh’ đẹp.</p></section></div>
+              </article>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-wellness" aria-labelledby="tab-wellness" hidden>
+              <h3>Young from every angle</h3><p>The serum as part of a healthy routine with yoga and pilates.</p><p class="hook"><b>Sample hook</b>“A workout to firm my body, Collagen 16 to firm my skin.”</p>
+              <article class="plan" lang="vi">
+                <h4>Pillar 5: Cải thiện 16 dấu hiệu lão hoá cho vẻ tươi trẻ mọi góc cạnh</h4>
+                <div class="plan__top"><div class="plan__pics"><img src="images/vichy-tiktok-wellness.webp" alt="Reference videos for this script" width="576" height="788" loading="lazy"></div><dl><div><dt>Direction</dt><dd><p>Truyền tải thông điệp “tươi trẻ toàn diện”, không chỉ vóc dáng săn chắc mà còn làn da khỏe mạnh, căng bóng. Nhấn mạnh hiệu quả của Vichy Collagen 16 trong hành trình chăm sóc sức khỏe và sắc đẹp từ trong ra ngoài.</p></dd></div><div><dt>Format</dt><dd><p>Short VDO (1,5 - 2 min)</p></dd></div><div><dt>Content type</dt><dd><p>Review hướng dẫn sử dụng kết hợp lối sống khỏe: yoga, pilate</p></dd></div><div><dt>Mục đích</dt><dd><p>Gợi mở lối sống kết hợp chăm vóc dáng và chăm da. Làm nổi bật tính năng:</p><ul><li>Cải thiện toàn bộ 16/16 dấu hiệu lão hoá da</li><li>Review sản phẩm có dẫn chứng rõ ràng hiệu quả sau một thời gian sử dụng</li></ul></dd></div><div><dt>Sản phẩm trọng tâm</dt><dd><p>Tinh chất VICHY LIFTACTIV SPECIALIST COLLAGEN 16 trẻ hoá &amp; săn chắc da</p></dd></div></dl></div>
+                <div class="plan__flow"><section><header><b>Hook</b><span>20%</span></header><p>Quan tâm vóc dáng săn chắc, nhưng không quên chăm sóc cho làn da trở nên săn chắc, căng bóng và tươi trẻ.</p><p><b>Một số hook mở đầu có thể sử dụng:</b></p><ul><li>Chọn workout săn dáng, chọn VICHY LIFTACTIV SPECIALIST COLLAGEN 16 săn da</li><li>Săn dáng, săn da chỉ với 1 routine cơ bản</li></ul></section><section><header><b>Content</b><span>50%</span></header><p><b>Giới thiệu sản phẩm:</b></p><ul><li>Serum kết cấu nhẹ, thấm nhanh, không gây bết</li><li>Dùng được cho da nhạy cảm, đặc biệt sau các buổi tập, khi da dễ mất nước, xỉn màu</li><li>Serum Collagen 16/16 giúp bảo vệ da, giúp kích hoạt sản sinh collagen trên da</li></ul><p><b>Test hiệu quả sau khi tập luyện:</b></p><ul><li>Apply sau khi tập luyện hoặc trước khi ngủ: cảm giác ẩm mịn, nhẹ mặt. Dùng 2 lần một ngày</li><li>Sáng hôm sau da căng hơn, săn và mướt</li></ul><p><b>Giải thích cơ chế:</b></p><ul><li>Niacinamide + Adenosine: chống oxy hóa, phục hồi hàng rào da</li><li>Tăng sinh collagen giúp da đàn hồi, giảm dấu hiệu lão hóa</li></ul></section><section><header><b>Highlight</b><span>20%</span></header><ul><li>Cải thiện toàn bộ 16/16 dấu hiệu lão hoá + Tác động toàn bộ 4 nhóm collagen</li><li>Công nghệ đột phá Co-bonding có khả năng liên kết &amp; củng cố tất cả các loại collagen, hình thành 1 mạng lưới Collagen mạnh mẽ</li></ul><p><b>Tác động kép:</b></p><ul><li>Giúp da săn chắc, tươi sáng</li><li>Hỗ trợ quá trình phục hồi da sau khi tập luyện</li></ul><p class="cta"><b>CTA:</b> “Chọn Collagen 16, cho làn da săn chắc như tập gym mỗi ngày!”</p></section></div>
+              </article>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-mix" aria-labelledby="tab-mix" hidden>
+              <h3>Firm body, firm skin</h3><p>Two scripts: a “cool down” for skin after a workout, and natural beauty with no need for a photo editing app.</p><p class="hook"><b>Sample hook</b>“Workout done, body strong, but skin on red alert. Why?”</p>
+              <article class="plan" lang="vi">
+                <h4>Pillar 6: Săn cơ, săn da, sinh đẹp toàn diện</h4>
+                <div class="plan__top"><div class="plan__pics"><img src="images/vichy-tiktok-mix.webp" alt="Reference videos for this script" width="576" height="436" loading="lazy"><p class="big">x3.6 COLLAGEN</p><img src="images/vichy-tiktok-collagen.webp" alt="Collagen before (Trước) and after four months (Sau 4 tháng)" width="494" height="236" loading="lazy"></div><dl><div><dt>Direction</dt><dd><p>Truyền tải real-life trigger khiến da nhanh xuống cấp dù sống healthy. Tập luyện xong, da đổ dầu, mất nước, lỗ chân lông to, xỉn màu... Là dấu hiệu bắt đầu của lão hóa sớm → Serum Vichy Collagen 16 là giải pháp phục hồi nhanh, giúp da căng bóng, đàn hồi trở lại, như một bài “cool down” cho làn da sau “workout”</p></dd></div><div><dt>Format</dt><dd><p>Short VDO (1,5 - 2 min)</p></dd></div><div><dt>Content type</dt><dd><p>Review</p></dd></div><div><dt>Mục đích</dt><dd><p>Giới thiệu sản phẩm Vichy Liftactiv Collagen Specialist 16. Gợi cảm giác da đang thiếu sự đàn hồi, và khô da. Show rõ hiệu quả:</p><ul><li>Cấp ẩm sâu, phục hồi da mất nước sau tập</li><li>x3.6 collagen, giúp da căng lại, giảm 33% nếp nhăn</li><li>Cải thiện 16/16 dấu hiệu lão hóa</li></ul></dd></div><div><dt>Sản phẩm trọng tâm</dt><dd><p>Tinh chất VICHY LIFTACTIV SPECIALIST COLLAGEN 16 trẻ hoá &amp; săn chắc da</p></dd></div></dl></div>
+                <div class="plan__flow"><section><header><b>Hook</b><span>20%</span></header><p><b>Một số hook mở đầu có thể sử dụng:</b></p><ul><li>Workout xong cơ thể khỏe nhưng da lại “báo động đỏ” - Vì sao vậy?</li><li>Top 3 thói quen yêu thích của tôi, top 1 săn sales, top 2 săn da căng khoẻ</li></ul></section><section><header><b>Content</b><span>50%</span></header><p><b>Giới thiệu sản phẩm:</b></p><ul><li>Serum kết cấu mỏng nhẹ, thấm cực nhanh</li><li>Dùng được cả cho da nhạy cảm, không kích ứng.</li><li>Serum Collagen 16 giúp bảo vệ da, giúp kích hoạt sản sinh collagen trên da</li></ul><p><b>Giải thích cơ chế:</b></p><ul><li>Peptides &amp; Rhamnose: Kích thích tăng sinh collagen</li><li>Niacinamide &amp; Adenosine: Giúp làm sáng da, chống oxy hóa, phục hồi hàng rào bảo vệ da</li><li>Maitake: Giữ ẩm tự nhiên, phục hồi da sau mất nước</li></ul></section><section><header><b>Highlight</b><span>30%</span></header><ul><li>Cải thiện toàn bộ 16/16 dấu hiệu lão hoá + Tác động toàn bộ 4 nhóm collagen</li><li>Công nghệ đột phá Co-bonding có khả năng liên kết &amp; củng cố tất cả các loại collagen, hình thành 1 mạng lưới Collagen mạnh mẽ</li></ul><p class="cta"><b>CTA:</b> Chọn Collagen 16/16, vì vẻ ngoài trẻ khỏe không chỉ đến từ cơ thể mà còn từ làn da săn chắc!</p></section></div>
+              </article>
+              <article class="plan" lang="vi">
+                <h4>Pillar 3: Không cần Xing Tu vì sinh đẹp tự nhiên nhờ Collagen 16/16</h4>
+                <div class="plan__top"><div class="plan__pics"><img src="images/vichy-tiktok-natural.webp" alt="Reference videos for this script" width="562" height="444" loading="lazy"><p class="big">x3.6 COLLAGEN</p><img src="images/vichy-tiktok-collagen.webp" alt="Collagen before (Trước) and after four months (Sau 4 tháng)" width="494" height="236" loading="lazy"></div><dl><div><dt>Direction</dt><dd><p>Truyền tải thông điệp về vẻ đẹp tự nhiên, không cần phải dùng nhiều bước phức tạp để che khuyết điểm. Collagen 16/16 giúp da săn chắc, giảm quầng thâm và làm mờ nếp nhăn. Làn da rạng rỡ, hoàn hảo dù dưới ánh đèn hay camera thường, đẹp không tì vết</p></dd></div><div><dt>Format</dt><dd><p>Short VDO (1,5 - 2 min)</p></dd></div><div><dt>Content type</dt><dd><p>Review</p></dd></div><div><dt>Mục đích</dt><dd><p>Giới thiệu sản phẩm Vichy Liftactiv Collagen Specialist 16. Gợi cảm giác da đang thiếu sự đàn hồi, và khô da. Show rõ hiệu quả:</p><ul><li>Cấp ẩm sâu, phục hồi da mất nước sau tập</li><li>x3.6 collagen, giúp da căng lại, giảm 33% nếp nhăn</li><li>Cải thiện 16/16 dấu hiệu lão hóa</li></ul></dd></div><div><dt>Sản phẩm trọng tâm</dt><dd><p>Tinh chất VICHY LIFTACTIV SPECIALIST COLLAGEN 16 trẻ hoá &amp; săn chắc da</p></dd></div></dl></div>
+                <div class="plan__flow"><section><header><b>Hook</b><span>20%</span></header><p><b>Một số hook mở đầu có thể sử dụng:</b></p><ul><li>Skincare giờ đơn giản hơn hẳn, chỉ cần Collagen 16/16 thôi là đủ để xoá tan cả 16 dấu hiệu lão hoá trên da rồi.</li><li>Mình đã không còn sử dụng kem che khuyết điểm, Từ khi dùng Collagen 16/16, da đã đều màu, nếp nhăn cũng mờ rõ rệt.</li><li>2025 rồi, tôi không muốn là “nạn nhân” của Xingtu khi chụp lookbook nữa!</li></ul></section><section><header><b>Content</b><span>50%</span></header><p><b>Giới thiệu sản phẩm:</b></p><ul><li>Serum kết cấu mỏng nhẹ, thấm cực nhanh</li><li>Dùng được cả cho da nhạy cảm, không kích ứng.</li><li>Serum Collagen 16 giúp bảo vệ da, giúp kích hoạt sản sinh collagen trên da</li></ul><p><b>Giải thích cơ chế:</b></p><ul><li>Peptides &amp; Rhamnose: Kích thích tăng sinh collagen</li><li>Niacinamide &amp; Adenosine: Giúp làm sáng da, chống oxy hóa, phục hồi hàng rào bảo vệ da</li><li>Maitake: Giữ ẩm tự nhiên, phục hồi da sau mất nước</li></ul></section><section><header><b>Highlight</b><span>30%</span></header><ul><li>Cải thiện toàn bộ 16/16 dấu hiệu lão hoá + Tác động toàn bộ 4 nhóm collagen</li><li>Công nghệ đột phá Co-bonding có khả năng liên kết &amp; củng cố tất cả các loại collagen, hình thành 1 mạng lưới Collagen mạnh mẽ</li></ul><p class="cta"><b>CTA:</b> Chọn Collagen 16, Trọn “sinh” đẹp</p><p>Đẹp tự nhiên, không cần che, Collagen 16/16 sẽ giúp bạn toả sáng mỗi ngày</p></section></div>
+              </article>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-fashion" aria-labelledby="tab-fashion" hidden>
+              <h3>Do not break your collagen streak</h3><p>A real-life review: first aid for skin after a long day of shooting in the sun.</p><p class="hook"><b>Sample hook</b>“Want skin that stays beautiful? Do not break your collagen streak.”</p>
+              <article class="plan" lang="vi">
+                <h4>Pillar 4: Sử dụng Collagen 16/16 đi em, do dự thì “mất chuỗi” collagen mất</h4>
+                <div class="plan__top"><div class="plan__pics"><img src="images/vichy-tiktok-fashion.webp" alt="Reference videos for this script" width="400" height="702" loading="lazy"></div><dl><div><dt>Direction</dt><dd><p>Truyền tải thông điệp về việc duy trì “chuỗi” collagen cho làn da ngay từ sớm. Giữ “chuỗi” Collagen, trọn “Sinh” đẹp.</p></dd></div><div><dt>Format</dt><dd><p>Short VDO (1,5 - 2 min)</p></dd></div><div><dt>Content type</dt><dd><p>Review thực tế sau một ngày quay chụp nắng gắt</p></dd></div><div><dt>Mục đích</dt><dd><p>Giới thiệu sản phẩm Vichy Liftactiv Collagen Specialist 16. Làm rõ hiệu quả phục hồi da sau tác động từ ánh nắng, make-up, bụi mịn. Truyền tải công dụng:</p><ul><li>Cấp ẩm sâu, phục hồi da mất nước sau tập</li><li>x3.6 collagen, giúp da căng lại, giảm 33% nếp nhăn</li><li>Cải thiện 16/16 dấu hiệu lão hóa</li></ul></dd></div><div><dt>Sản phẩm trọng tâm</dt><dd><p>Tinh chất VICHY LIFTACTIV SPECIALIST COLLAGEN 16 trẻ hoá &amp; săn chắc da</p></dd></div></dl></div>
+                <div class="plan__flow"><section><header><b>Hook</b><span>20%</span></header><p><b>Một số hook mở đầu có thể sử dụng:</b></p><ul><li>“Bạn có biết, giữ chuỗi Collagen ngay từ khi còn trẻ chính là bí quyết để da luôn tươi trẻ, căng mịn không tuổi?”</li><li>Muốn da đẹp lâu dài, đừng để “mất chuỗi” collagen, giữ chuỗi để da luôn căng mịn và đàn hồi</li><li>Xinh xập xình sập sàn, da “sinh” săn chắc mịn màng</li></ul></section><section><header><b>Content</b><span>50%</span></header><p><b>Test hiệu quả sau khi sử dụng</b></p><ul><li>Dùng serum ngay sau một ngày dài make up</li><li>Zoom da: mệt, khô, nhăn, sau khi dùng thấy căng, mềm, bóng nhẹ</li><li>Cảm nhận: nhẹ, mát, không nhờ</li></ul><p><b>Giới thiệu sản phẩm:</b></p><ul><li>Serum kết cấu mỏng nhẹ, thấm cực nhanh</li><li>Dùng được cả cho da nhạy cảm, không kích ứng.</li><li>Serum Collagen 16 giúp bảo vệ da, giúp kích hoạt sản sinh collagen trên da</li></ul><p><b>Giải thích cơ chế:</b></p><ul><li>Peptides &amp; Rhamnose: Kích thích tăng sinh collagen</li><li>Niacinamide &amp; Adenosine: Giúp làm sáng da, chống oxy hóa, phục hồi hàng rào bảo vệ da</li><li>Maitake: Giữ ẩm tự nhiên, phục hồi da sau mất nước</li></ul></section><section><header><b>Highlight</b><span>30%</span></header><ul><li>Cải thiện toàn bộ 16/16 dấu hiệu lão hoá + Tác động toàn bộ 4 nhóm collagen giúp da giữ độ đàn hồi tốt</li><li>Công nghệ đột phá Co-bonding có khả năng liên kết &amp; củng cố tất cả các loại collagen, hình thành 1 mạng lưới Collagen mạnh mẽ</li></ul><p class="cta"><b>CTA:</b> Vichy Collagen 16 - Cải thiện 16/16 dấu hiệu lão hóa. Chọn Collagen 16, trọn ‘sinh’ đẹp.</p></section></div>
+              </article>
+            </div>
+            <p class="sheet__note">The scripts are in Vietnamese. Words and pictures come from my original deck, the layout was redesigned for this page.</p>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- ========== 2. YSL BEAUTY ========== -->
+    <section class="brand brand--ysl" id="ysl">
+      <div class="band">
+        <div class="container">
+          <div class="brand__top"><p class="step">2 · YSL Beauty</p><img class="mark" src="images/logo-ysl.png" alt="YSL Beauty"></div>
+          <h2 class="headline" data-lines><span class="line"><span>Beauty, worn</span></span><span class="line"><span>like fashion.</span></span></h2>
+          <ul class="points">
+            <li data-rise><h3>The brand</h3><p>YSL Beauty relaunched two products in Vietnam: its cushion and the MYSLF fragrance.</p></li>
+            <li data-rise><h3>The challenge</h3><p>Premium beauty is crowded, so each product needed a clear identity.</p></li>
+            <li data-rise><h3>The solution</h3><p>Show the product as a style statement, not only as makeup or perfume.</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container brand__work">
+        <ul class="projects">
+          <li class="project" data-rise>
+            <button class="project__pic" type="button" data-open="ysl-cushion" aria-label="Open YSL Cushion"><img src="images/ysl-cushion-deck-1.jpg" alt="" width="1600" height="900" loading="lazy"></button>
+            <div class="project__text"><h3>YSL Cushion</h3><p class="mono">August · Content angle</p><p>A cushion that becomes a fashion piece with its bag charm.</p><button class="project__more" type="button" data-open="ysl-cushion">See the project <span aria-hidden="true">→</span></button></div>
+          </li>
+          <li class="project" data-rise>
+            <button class="project__pic" type="button" data-open="ysl-myslf" aria-label="Open YSL MYSLF"><img src="images/ysl-myslf.jpg" alt="" width="1808" height="981" loading="lazy"></button>
+            <div class="project__text"><h3>YSL MYSLF</h3><p class="mono">July · Content direction</p><p>A fragrance for mature, elegant men with their own character.</p><button class="project__more" type="button" data-open="ysl-myslf">See the project <span aria-hidden="true">→</span></button></div>
+          </li>
+        </ul>
+        <dialog class="sheet" id="ysl-cushion" aria-labelledby="ysl-cushion-title" data-lenis-prevent>
+          <div class="sheet__box">
+            <button class="sheet__close" type="button" aria-label="Close">×</button>
+            <p class="step">YSL Beauty · August</p>
+            <h2 id="ysl-cushion-title">YSL Cushion</h2>
+            <div class="brief"><div><h4>Context</h4><p>The cushion returned with a bag charm, aiming to be number one in premium cushions.</p></div><div><h4>My part</h4><p>Proposed the “fashion statement” angle, a beauty and lifestyle content flow, hooks, calls to action and direction for KOLs and KOCs.</p></div><div><h4>Result</h4><p>Client buy-in on the first submission.</p></div></div>
+<p class="sheet__note">Some slides from my content direction deck, in Vietnamese.</p>
+            <div class="deck" aria-roledescription="carousel" aria-label="Slides from the YSL Cushion deck">
+              <div class="deck__track" tabindex="0"><figure class="slide"><a href="images/ysl-cushion-deck-1.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL Cushion deck, slide 1:  YSL Cushion, content direction Five creator groups, each with its own video ideas."><img src="images/ysl-cushion-deck-1.jpg" alt="the YSL Cushion deck, slide 1:  YSL Cushion, content direction Five creator groups, each with its own video ideas." width="1600" height="900" loading="lazy"></a><figcaption><b>YSL Cushion, content direction</b>Five creator groups, each with its own video ideas.</figcaption></figure><figure class="slide"><a href="images/ysl-cushion-deck-2.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL Cushion deck, slide 2:  One product, a better makeup look Beauty blogger: no filter, just a thin and natural base."><img src="images/ysl-cushion-deck-2.jpg" alt="the YSL Cushion deck, slide 2:  One product, a better makeup look Beauty blogger: no filter, just a thin and natural base." width="1600" height="900" loading="lazy"></a><figcaption><b>One product, a better makeup look</b>Beauty blogger: no filter, just a thin and natural base.</figcaption></figure><figure class="slide"><a href="images/ysl-cushion-deck-3.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL Cushion deck, slide 3:  Five products out, one cushion in Creative girl: a lighter bag, the same finished look."><img src="images/ysl-cushion-deck-3.jpg" alt="the YSL Cushion deck, slide 3:  Five products out, one cushion in Creative girl: a lighter bag, the same finished look." width="1600" height="900" loading="lazy"></a><figcaption><b>Five products out, one cushion in</b>Creative girl: a lighter bag, the same finished look.</figcaption></figure><figure class="slide"><a href="images/ysl-cushion-deck-4.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL Cushion deck, slide 4:  The YSL charm is back Beauty advocate: unbox the case, then wear it on the bag."><img src="images/ysl-cushion-deck-4.jpg" alt="the YSL Cushion deck, slide 4:  The YSL charm is back Beauty advocate: unbox the case, then wear it on the bag." width="1600" height="900" loading="lazy"></a><figcaption><b>The YSL charm is back</b>Beauty advocate: unbox the case, then wear it on the bag.</figcaption></figure><figure class="slide"><a href="images/ysl-cushion-deck-5.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL Cushion deck, slide 5:  An icon for the stylish girl Creative girl: a cushion that becomes a fashion accessory."><img src="images/ysl-cushion-deck-5.jpg" alt="the YSL Cushion deck, slide 5:  An icon for the stylish girl Creative girl: a cushion that becomes a fashion accessory." width="1600" height="900" loading="lazy"></a><figcaption><b>An icon for the stylish girl</b>Creative girl: a cushion that becomes a fashion accessory.</figcaption></figure><figure class="slide"><a href="images/ysl-cushion-deck-6.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL Cushion deck, slide 6:  Couple content Lifestyle: he does her makeup, and she explains “girl math”."><img src="images/ysl-cushion-deck-6.jpg" alt="the YSL Cushion deck, slide 6:  Couple content Lifestyle: he does her makeup, and she explains “girl math”." width="1600" height="900" loading="lazy"></a><figcaption><b>Couple content</b>Lifestyle: he does her makeup, and she explains “girl math”.</figcaption></figure></div>
+              <div class="deck__bar"><div class="deck__nav"><button type="button" data-step="-1" aria-label="Previous slide">←</button><span class="deck__count" aria-live="polite">1 / 6</span><button type="button" data-step="1" aria-label="Next slide">→</button></div><a class="deck__link" href="https://docs.google.com/presentation/d/1aQD2WsvDgzXn5aZ9PujB06IS6CLbUQWEiAAJ0_fyQXM/edit" target="_blank" rel="noopener">See the full deck <span aria-hidden="true">↗</span></a></div>
+            </div>
+            <h3 class="sheet__sub">The campaign behind it</h3>
+            <div class="pair"><figure class="slide"><a href="images/ysl-cushion.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: YSL Le Cushion Encre de Peau"><img src="images/ysl-cushion.jpg" alt="YSL Le Cushion Encre de Peau" width="1719" height="962" loading="lazy"></a><figcaption><b>The product</b>“Naturally beautiful, just like real skin.”</figcaption></figure><figure class="slide"><a href="images/ysl-cushion-campaign.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: Two-month campaign: content, gifting and re-targeting"><img src="images/ysl-cushion-campaign.jpg" alt="Two-month campaign: content, gifting and re-targeting" width="1296" height="718" loading="lazy"></a><figcaption><b>Two months, three steps</b>Content, couture gifting, then a workshop for returning customers. Planned numbers are hidden.</figcaption></figure></div>
+          </div>
+        </dialog>
+        <dialog class="sheet" id="ysl-myslf" aria-labelledby="ysl-myslf-title" data-lenis-prevent>
+          <div class="sheet__box">
+            <button class="sheet__close" type="button" aria-label="Close">×</button>
+            <p class="step">YSL Beauty · July</p>
+            <h2 id="ysl-myslf-title">YSL MYSLF</h2>
+            <div class="brief"><div><h4>Context</h4><p>The relaunch speaks to mature men through faces such as Jun Phạm and Thiên Minh.</p></div><div><h4>My part</h4><p>Proposed the content angles, a social flow built around the ambassadors, and a filming guide for KOLs and KOCs.</p></div><div><h4>Result</h4><p>Client buy-in after two rounds.</p></div></div>
+<p class="sheet__note">Some slides from my content direction deck.</p>
+            <div class="deck" aria-roledescription="carousel" aria-label="Slides from the YSL MYSLF deck">
+              <div class="deck__track" tabindex="0"><figure class="slide"><a href="images/ysl-myslf-deck-1.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL MYSLF deck, slide 1:  YSL MYSLF, content direction Ideas for content creators and for scent experts."><img src="images/ysl-myslf-deck-1.jpg" alt="the YSL MYSLF deck, slide 1:  YSL MYSLF, content direction Ideas for content creators and for scent experts." width="1600" height="900" loading="lazy"></a><figcaption><b>YSL MYSLF, content direction</b>Ideas for content creators and for scent experts.</figcaption></figure><figure class="slide"><a href="images/ysl-myslf-deck-2.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL MYSLF deck, slide 2:  All black, never boring The bottle and the outfit share one bold, simple look."><img src="images/ysl-myslf-deck-2.jpg" alt="the YSL MYSLF deck, slide 2:  All black, never boring The bottle and the outfit share one bold, simple look." width="1600" height="900" loading="lazy"></a><figcaption><b>All black, never boring</b>The bottle and the outfit share one bold, simple look.</figcaption></figure><figure class="slide"><a href="images/ysl-myslf-deck-3.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL MYSLF deck, slide 3:  Scent like my idol Smelling like an idol makes fans feel closer to them."><img src="images/ysl-myslf-deck-3.jpg" alt="the YSL MYSLF deck, slide 3:  Scent like my idol Smelling like an idol makes fans feel closer to them." width="1600" height="900" loading="lazy"></a><figcaption><b>Scent like my idol</b>Smelling like an idol makes fans feel closer to them.</figcaption></figure><figure class="slide"><a href="images/ysl-myslf-deck-4.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL MYSLF deck, slide 4:  Clean boy The “clean girl” trend, now for men who like it fresh and neat."><img src="images/ysl-myslf-deck-4.jpg" alt="the YSL MYSLF deck, slide 4:  Clean boy The “clean girl” trend, now for men who like it fresh and neat." width="1600" height="900" loading="lazy"></a><figcaption><b>Clean boy</b>The “clean girl” trend, now for men who like it fresh and neat.</figcaption></figure><figure class="slide"><a href="images/ysl-myslf-deck-5.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL MYSLF deck, slide 5:  He walked away, the scent did not One scent for the day, one for the night."><img src="images/ysl-myslf-deck-5.jpg" alt="the YSL MYSLF deck, slide 5:  He walked away, the scent did not One scent for the day, one for the night." width="1600" height="900" loading="lazy"></a><figcaption><b>He walked away, the scent did not</b>One scent for the day, one for the night.</figcaption></figure><figure class="slide"><a href="images/ysl-myslf-deck-6.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: the YSL MYSLF deck, slide 6:  Stop smelling like her ex A bold hook for a scent that is familiar but never common."><img src="images/ysl-myslf-deck-6.jpg" alt="the YSL MYSLF deck, slide 6:  Stop smelling like her ex A bold hook for a scent that is familiar but never common." width="1600" height="900" loading="lazy"></a><figcaption><b>Stop smelling like her ex</b>A bold hook for a scent that is familiar but never common.</figcaption></figure></div>
+              <div class="deck__bar"><div class="deck__nav"><button type="button" data-step="-1" aria-label="Previous slide">←</button><span class="deck__count" aria-live="polite">1 / 6</span><button type="button" data-step="1" aria-label="Next slide">→</button></div><a class="deck__link" href="https://docs.google.com/presentation/d/19016uApEZuAo_3hitD9B001k73UB2AHIkcY_wZyI5QA/edit" target="_blank" rel="noopener">See the full deck <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- ========== 3. LA ROCHE-POSAY ========== -->
+    <section class="brand brand--lrp" id="lrp">
+      <div class="band">
+        <div class="container">
+          <div class="brand__top"><p class="step">3 · La Roche-Posay</p><img class="mark" src="images/logo-la-roche-posay-dark.png" alt="La Roche-Posay"></div>
+          <h2 class="headline" data-lines><span class="line"><span>Double the power,</span></span><span class="line"><span>in 8 hours.</span></span></h2>
+          <ul class="points">
+            <li data-rise><h3>The brand</h3><p>La Roche-Posay paired two Effaclar products, a cleansing gel and a cream, for acne-prone skin.</p></li>
+            <li data-rise><h3>The challenge</h3><p>Young people want acne care that is fast, safe and recommended by dermatologists.</p></li>
+            <li data-rise><h3>The solution</h3><p>One message, “Double the power, less acne after 8 hours”, adapted to three levels of acne.</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container brand__work">
+        <ul class="projects">
+          <li class="project" data-rise>
+            <button class="project__pic" type="button" data-open="lrp-effaclar" aria-label="Open Effaclar combo"><img src="images/lrp-effaclar.jpg" alt="" width="663" height="374" loading="lazy"></button>
+            <div class="project__text"><h3>Effaclar combo</h3><p class="mono">Q3 2025 · Advocacy</p><p>Content angles and creator direction for mild, moderate and severe acne.</p><button class="project__more" type="button" data-open="lrp-effaclar">See the project <span aria-hidden="true">→</span></button></div>
+          </li>
+        </ul>
+        <dialog class="sheet" id="lrp-effaclar" aria-labelledby="lrp-effaclar-title" data-lenis-prevent>
+          <div class="sheet__box">
+            <button class="sheet__close" type="button" aria-label="Close">×</button>
+            <p class="step">La Roche-Posay · Q3 2025</p>
+            <h2 id="lrp-effaclar-title">Effaclar combo</h2>
+            <div class="brief"><div><h4>Context</h4><p>Effaclar Purifying Foaming Gel M+ and Effaclar Duo+ M form one complete routine.</p></div><div><h4>My part</h4><p>Proposed angles around the x2 effect, a flow that mixes testimonials and lifestyle, and visuals that feel scientific but close.</p></div></div>
+<p class="sheet__note">Original slides, in Vietnamese. Click a slide to see it full size.</p>
+            <div class="pair"><figure class="slide"><a href="images/lrp-direction.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: Advocacy direction for three levels of acne"><img src="images/lrp-direction.jpg" alt="Advocacy direction for three levels of acne" width="663" height="370" loading="lazy"></a><figcaption><b>1. The direction</b>Topics and creators matched to each level of acne.</figcaption></figure><figure class="slide"><a href="images/lrp-message.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: Combo x2 power, less acne in 8 hours"><img src="images/lrp-message.jpg" alt="Combo x2 power, less acne in 8 hours" width="659" height="376" loading="lazy"></a><figcaption><b>2. The message</b>One cleans deep, one calms. Together they work twice as hard.</figcaption></figure><figure class="slide"><a href="images/lrp-mild.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: Demo angle for mild acne"><img src="images/lrp-mild.jpg" alt="Demo angle for mild acne" width="649" height="375" loading="lazy"></a><figcaption><b>3. Mild acne</b>Home care, with before and after pictures.</figcaption></figure><figure class="slide"><a href="images/lrp-moderate.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: Demo angle for moderate acne"><img src="images/lrp-moderate.jpg" alt="Demo angle for moderate acne" width="666" height="366" loading="lazy"></a><figcaption><b>4. Moderate acne</b>“Control your acne, do not let it control you.”</figcaption></figure><figure class="slide"><a href="images/lrp-severe.jpg" target="_blank" rel="noopener" aria-label="Open the full slide: Demo angle for severe acne"><img src="images/lrp-severe.jpg" alt="Demo angle for severe acne" width="665" height="374" loading="lazy"></a><figcaption><b>5. Severe acne</b>A skin diary after microneedling.</figcaption></figure></div>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- ========== LINK TO THE NEXT PROJECT ========== -->
+    <a class="next" href="../generali/index.html">
+      <span class="mono">Next case</span>
+      <span class="headline">Generali VITA <span class="accent">→</span></span>
+    </a>
+  </main>
+
+  <footer class="footer">
+    <a class="nav__logo" href="../../index.html">Tram Tran</a>
+    <p>© 2026 Tram Tran</p>
+    <nav aria-label="Contact links"><a href="mailto:tramtran.contact@gmail.com">Email</a><a href="https://www.linkedin.com/in/tranthithuytram/" target="_blank" rel="noopener">LinkedIn</a></nav>
+  </footer>
+</body>
+</html>
