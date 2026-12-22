@@ -9,7 +9,7 @@
   url: 'https://impmarketing.co/',
   thumb: ['blog-1.jpg', 1200, 630],
   text: [
-    'Writing blog content for IMP Marketing, including SEO & GEO articles and eCommerce case studies featuring brands such as Sunhouse, Curacoro, Kolor, and Kreizi Beauty.',
+    'Writing blog content for IMP Marketing, including 60+ SEO & GEO articles and eCommerce case studies featuring brands such as Sunhouse, Curacoro, Kolor, and Kreizi Beauty.',
     'Developing social media content that translates marketing insights into engaging, audience-focused stories.'
   ],
   blocks: [
