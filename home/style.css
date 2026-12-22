@@ -65,7 +65,7 @@ ul { list-style: none; padding: 0; }
 /* The portrait stands behind the headline; its lower edge fades into the page. */
 .hero__photo { position: absolute; left: 0; right: 0; top: clamp(70px, 9svh, 100px); height: 82svh; display: flex; justify-content: center; }
 .hero__photo::before { content: ""; position: absolute; left: 50%; top: 2%; width: min(760px, 110vw); height: 78%; translate: -50% 0; background: radial-gradient(closest-side, rgb(160 124 255 / .5), rgb(160 124 255 / .14) 60%, transparent); }
-.hero__photo img { position: relative; height: 100%; width: auto; max-width: none; -webkit-mask-image: linear-gradient(#000 52%, transparent 88%); mask-image: linear-gradient(#000 52%, transparent 88%); }
+.hero__photo img { position: relative; height: 100%; width: auto; max-width: none; -webkit-mask-image: linear-gradient(#000 34%, rgb(0 0 0 / .3) 52%, rgb(0 0 0 / .16) 68%, transparent 88%); mask-image: linear-gradient(#000 34%, rgb(0 0 0 / .3) 52%, rgb(0 0 0 / .16) 68%, transparent 88%); }
 .hero__content { position: relative; align-self: end; text-align: center; padding: 0 var(--gutter) clamp(76px, 10svh, 96px); width: 100%; }
 .hero__content .eyebrow { margin: 1.5rem 0 0; color: var(--text); }
 .hero__content .headline { text-shadow: 0 4px 50px rgb(11 8 19 / .75); }
